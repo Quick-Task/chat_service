@@ -15,4 +15,4 @@ RUN bundle install
 EXPOSE 3000
 
 # correr rails
-CMD ["rails", "s", "-b", "0.0.0.0"]
+CMD ["bash", "start.sh"]
